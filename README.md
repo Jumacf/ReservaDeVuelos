@@ -1,6 +1,17 @@
-<img src="logo.png" alt="Sistema de Reserva de Vuelos" width="200"/>
 
-Aplicación de consola desarrollada en Python para gestionar reservas de vuelos, implementando el patrón de diseño Modelo-Vista-Controlador (MVC). Este proyecto tiene fines educativos y corresponde a la resolución de un ejercicio de la materia Programación IV del cuarto cuatrimestre de la Tecnicatura Superior en Desarrollo de Software, dictada en el Instituto Tecnológico de Santiago del Estero, Capital, Provincia de Santiago del Estero, Argentina.
+
+# Sistema de Reserva de Vuelos
+
+<table>
+  <tr>
+    <td style="vertical-align:top; min-width:350px;">
+      Aplicación de consola desarrollada en Python para gestionar reservas de vuelos, implementando el patrón de diseño Modelo-Vista-Controlador (MVC). Este proyecto tiene fines educativos y corresponde a la resolución de un ejercicio de la materia Programación IV del cuarto cuatrimestre de la Tecnicatura Superior en Desarrollo de Software, dictada en el Instituto Tecnológico de Santiago del Estero, Capital, Provincia de Santiago del Estero, Argentina.
+    </td>
+    <td>
+      <img src="logo.png" alt="Sistema de Reserva de Vuelos" width="240">
+    </td>
+  </tr>
+</table>
 
 
 
