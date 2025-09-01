@@ -1,16 +1,19 @@
-![Sistema de Reserva de Vuelos](ChatGPT Image 31 ago 2025, 22_25_16.png)
+
+![Sistema de Reserva de Vuelos](logo.png)
 
 Aplicación de consola desarrollada en Python para gestionar reservas de vuelos, implementando el patrón de diseño Modelo-Vista-Controlador (MVC). Este proyecto tiene fines educativos y corresponde a la resolución de un ejercicio de la materia Programación IV del cuarto cuatrimestre de la Tecnicatura Superior en Desarrollo de Software, dictada en el Instituto Tecnológico de Santiago del Estero, Capital, Provincia de Santiago del Estero, Argentina.
 
+
+
 ## Estructura del proyecto
 
-
-SistemaRerservaVuelos/
-│
+```
+SistemaReservaVuelos/
 ├── modelo2.py      # Clases del modelo: Vuelo, Reserva, SistemaDeReservas
 ├── vista.py        # Interfaz de usuario por consola
 ├── controlador.py  # Lógica de control y conexión entre modelo y vista
 └── main.py         # Punto de entrada de la aplicación
+```
 
 
 ## Características
